@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Models / data
+backend/models_store/*.pkl
+backend/models_store/*.joblib
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# RAG vector store
+chroma_db/
+
+# Env / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+# Backend / API
+fastapi
+uvicorn[standard]
+websockets
+pydantic
+
+# Predictive engine
+scikit-learn
+numpy
+pandas
+joblib
+
+# Local LLM + RAG
+ollama
+chromadb
+sentence-transformers
+
+# Digital twin sandbox
+docker
+
+# Utilities
+pyyaml
+python-multipart
